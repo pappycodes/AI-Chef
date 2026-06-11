@@ -1,0 +1,6 @@
+{
+  "name": "Pantry Chef",
+  "description": "Sleek lightweight recipe generator, meal planner, nutrition tracker, and voice assistant using Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
